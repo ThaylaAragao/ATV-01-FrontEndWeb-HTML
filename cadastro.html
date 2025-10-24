@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro - ONG Faça o Bem</title>
+</head>
+<body>
+  <header>
+    <h1>Cadastro de Voluntário ou Apoiador</h1>
+    <nav aria-label="Navegação principal">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="projeto.html">Projetos</a></li>
+        <li><a href="cadastro.html">Cadastro</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Faça parte da ONG Faça o Bem</h2>
+      <p>Preencha o formulário abaixo para se inscrever como voluntário ou apoiador.</p>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Dados Pessoais</legend>
+
+          <label for="nome">Nome Completo:</label>
+          <input type="text" id="nome" name="nome" required>
+
+          <label for="email">E-mail:</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="cpf">CPF:</label>
+          <input type="text" id="cpf" name="cpf" required placeholder="000.000.000-00">
+
+          <label for="telefone">Telefone:</label>
+          <input type="tel" id="telefone" name="telefone" required placeholder="(00) 00000-0000">
+
+          <label for="nascimento">Data de Nascimento:</label>
+          <input type="date" id="nascimento" name="nascimento" required>
+        </fieldset>
+
+        <fieldset>
+          <legend>Endereço</legend>
+
+          <label for="cep">CEP:</label>
+          <input type="text" id="cep" name="cep" required placeholder="00000-000">
+
+          <label for="endereco">Endereço:</label>
+          <input type="text" id="endereco" name="endereco" required>
+
+          <label for="cidade">Cidade:</label>
+          <input type="text" id="cidade" name="cidade" required>
+
+          <label for="estado">Estado:</label>
+          <select id="estado" name="estado" required>
+            <option value="">Selecione</option>
+            <option value="SP">SP</option>
+            <option value="RJ">RJ</option>
+            <option value="MG">MG</option>
+            <option value="BA">BA</option>
+          </select>
+        </fieldset>
+
+        <fieldset>
+          <legend>Área de Interesse</legend>
+
+          <label for="area">Escolha uma área:</label>
+          <select id="area" name="area" required>
+            <option value="">Selecione</option>
+            <option value="educacao">Educação</option>
+            <option value="alimentacao">Alimentação</option>
+            <option value="logistica">Logística</option>
+            <option value="saude">Saúde</option>
+          </select>
+
+          <label for="mensagem">Por que deseja participar?</label>
+          <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte um pouco sobre suas motivações..."></textarea>
+        </fieldset>
+
+        <p>
+          <button type="submit">Enviar</button>
+          <button type="reset">Limpar</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 ONG Faça o Bem - Todos os direitos reservados</p>
+  </footer>
+</body>
+</html>
